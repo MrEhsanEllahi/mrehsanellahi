@@ -1,27 +1,30 @@
-# Hi, I'm Ahsan 👋
+# Ahsan Ellahi
 
-Software engineer passionate about **system design and distributed architectures**. I love solving complex technical challenges and building scalable, production-grade backend systems. 6+ years of experience with Python and Laravel, cloud technologies, and modern frameworks.
+**Senior Software Engineer · Backend & Full-Stack**
 
-**Open-source contributor** to [Apache Airflow](https://github.com/apache/airflow)
+I have 7+ years of experience building, maintaining, and modernizing business-critical applications across mortgage technology, logistics, and e-commerce.
 
----
+My work combines backend development, application modernization, API integrations, database performance, and production support. I lead engineering teams, work directly with business stakeholders, and use agentic AI alongside code reviews and regression testing.
 
-## What I Do
+## Selected experience
 
-I design and architect backend systems that are **reliable, scalable, and maintainable**. My passion is system design — understanding how components interact, optimizing for performance, and creating architectures that grow with business needs.
+- **FullStack** — Leading legacy PHP and CakePHP modernization for a mortgage technology platform, alongside product development and client support.
+- **AI TechSpire** — Modernized a legacy CRM, built an AI-powered voice and chat assistant, and unified payment integrations.
+- **Shorages** — Led backend architecture for warehouse management and multichannel e-commerce platforms, including integrations and background processing.
+- **SuperAnnotate** — Evaluated AI-generated code for correctness, security, and performance.
 
----
+## Technical stack
 
-## Let's Connect
+| Area | Technologies |
+| --- | --- |
+| Backend | PHP, Laravel, CakePHP, Python, Django, FastAPI, Node.js |
+| Frontend | JavaScript, Vue.js, Inertia.js |
+| Data & integrations | MySQL, PostgreSQL, Redis, REST, GraphQL, webhooks, queues |
+| Infrastructure & quality | Docker, CI/CD, AWS fundamentals, Git, PHPUnit, Playwright |
+| AI engineering | Claude Code, OpenAI Codex, Devin, RAG, OpenAI Realtime API |
 
-**Email:** mrehsanellahi@gmail.com  
-**LinkedIn:** [linkedin.com/in/mrehsanellahi](https://linkedin.com/in/mrehsanellahi)  
-**GitHub:** [github.com/MrEhsanEllahi](https://github.com/mrehsanellahi)
+Open to remote senior software engineering opportunities.
 
----
+[LinkedIn](https://www.linkedin.com/in/mrehsanellahi) · [Email](mailto:mrehsanellahi@gmail.com)
 
-### 💼 Open to Work
-
-I'm actively looking for opportunities to work on challenging technical problems — whether that's designing distributed systems, optimizing performance, or building scalable backend architectures. 
-
-If you're building something ambitious and need an engineer who loves system design and owns outcomes, let's talk.
+*My contribution graph includes authorized historical commit activity imported from private Bitbucket repositories as empty commits. No proprietary source code is shared.*
