@@ -29,5 +29,3 @@ Much of my work involves improving existing applications, developing new feature
 I'm open to remote senior software engineering roles.
 
 [LinkedIn](https://www.linkedin.com/in/mrehsanellahi) · [Email](mailto:mrehsanellahi@gmail.com)
-
-*My contribution graph includes historical commits from private Bitbucket repositories, imported with permission as empty Git commits. No proprietary code is included.*
